@@ -1,0 +1,3 @@
+// Fichier main.ts modifié pour le TP24
+// Point d'entrée de l'application Angular
+// ...existing code...

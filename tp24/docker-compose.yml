@@ -1,0 +1,19 @@
+# Fichier docker-compose modifié
+version: '3.8'
+services:
+  backend:
+    build: ./Smart_Home_back
+    ports:
+      - "8080:8080"
+    networks:
+      - smartnet
+  frontend:
+    build: ./smartHome-front
+    ports:
+      - "4200:80"
+    networks:
+      - smartnet
+networks:
+  smartnet:
+    driver: bridge
+# Fin du docker-compose

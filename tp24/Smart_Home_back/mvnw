@@ -1,0 +1,4 @@
+#!/bin/sh
+# Script mvnw modifié pour le TP24
+# Utilisez ce script pour lancer Maven Wrapper
+# ...existing code...

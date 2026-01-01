@@ -1,0 +1,3 @@
+// Fichier app.component.ts modifié pour le TP24
+// Composant principal de l'application Angular
+// ...existing code...
